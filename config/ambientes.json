@@ -1,0 +1,22 @@
+{
+  "_comentario": "Un bloque por ambiente. Se elige con AMBIENTE=dev|certi|local. Cualquier valor se sobrescribe con una variable de entorno en MAYÚSCULAS (BASEURL...). En el Excel: url = {{baseUrl}}/ruta. 'salud' se llama antes de empezar hasta recibir 200 (Render gratuito se duerme).",
+  "local": {
+    "baseUrl": "http://localhost:3000",
+    "salud": "/api/health",
+    "espera_despertar_seg": 20
+  },
+  "dev": {
+    "baseUrl": "https://aurora-vida-dev.onrender.com",
+    "salud": "/api/health",
+    "espera_despertar_seg": 120
+  },
+  "certi": {
+    "baseUrl": "",
+    "salud": "/api/health",
+    "espera_despertar_seg": 120
+  },
+  "prod": {
+    "baseUrl": "",
+    "bloqueado": true
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "_fuente": "https://jmaurtuaq2021.github.io/aurora-vida-contratos/diseno-hu01.html (hace las veces de Figma)",
+  "_como_se_usa": "Una regla por elemento y pantalla. '@id' busca [data-testid='id'] o #id. Comparadores: '16px' (±0.5), '>=48', '<=460', '320..400', '~texto', '#RRGGBB', 're:...'. 'movil'/'escritorio' cambian la regla para ese viewport; 'solo' la limita a esos viewports; 'opcional' no falla si el elemento no existe.",
+  "tokens": {
+    "colores": {"noche": "#1F2B4D", "noche_suave": "#2C3A63", "alba": "#F4C152", "alba_intensa": "#E9AD2C", "cielo": "#EEF2F8",
+                "tinta": "#1A2233", "bruma": "#5F6E8C", "niebla": "#B8C3DD", "linea": "#C9D2E3", "error": "#B42318",
+                "error_fondo": "#FDECEA", "blanco": "#FFFFFF"},
+    "fuente": "Bricolage Grotesque"
+  },
+  "viewports": {"escritorio": [1280, 900], "movil": [390, 844]},
+  "pantallas": {
+    "inicial": [
+      {"nombre": "Titular", "selector": "h1", "texto": "¿Cuánto cuesta proteger a tu familia?",
+       "estilos": {"font-size": "49.6px", "font-weight": "750", "font-family": "~Bricolage Grotesque"},
+       "movil": {"estilos": {"font-size": "32px"}}},
+      {"nombre": "Etiqueta de campo", "selector": "label", "opcional": true,
+       "estilos": {"font-size": "16px", "font-weight": "650"}},
+      {"nombre": "Fecha de nacimiento", "selector": "@cotizador-fecha-nacimiento-input",
+       "estilos": {"font-size": "16px", "font-weight": "400", "border-top-width": "0.8px", "border-top-left-radius": "10px"},
+       "medidas": {"alto": ">=48"}},
+      {"nombre": "Suma asegurada", "selector": "@cotizador-suma-asegurada-select",
+       "estilos": {"font-size": "16px", "border-top-width": "0.8px", "border-top-left-radius": "10px"},
+       "medidas": {"alto": ">=48"}},
+      {"nombre": "Plazo", "selector": "@cotizador-plazo-select",
+       "estilos": {"font-size": "16px", "border-top-width": "0.8px", "border-top-left-radius": "10px"},
+       "medidas": {"alto": ">=48"}},
+      {"nombre": "Botón Calcular", "selector": "@cotizador-calcular-btn", "texto": "Calcular prima",
+       "estilos": {"font-size": "16.8px", "font-weight": "700", "border-top-left-radius": ">=25px"},
+       "medidas": {"alto": "51"},
+       "movil": {"ancho_como": "form"}},
+      {"nombre": "Formulario", "selector": "form", "opcional": true, "solo": ["escritorio"], "medidas": {"ancho": "<=460"}},
+      {"nombre": "Panel vacío", "selector": "@cotizador-vacio-msg", "texto": "Completa tus datos y calcula para ver tu prima."}
+    ],
+    "errores": [
+      {"nombre": "Error fecha", "selector": "@cotizador-fecha-nacimiento-error-msg", "texto": "Ingresa tu fecha de nacimiento.",
+       "estilos": {"font-size": "14.4px", "font-weight": "550", "color": "#B42318"}},
+      {"nombre": "Error fumador", "selector": "@cotizador-fumador-error-msg", "texto": "Indica si fumas.",
+       "estilos": {"font-size": "14.4px", "font-weight": "550", "color": "#B42318"}},
+      {"nombre": "Error suma", "selector": "@cotizador-suma-asegurada-error-msg", "texto": "Elige la suma asegurada.",
+       "estilos": {"font-size": "14.4px", "font-weight": "550", "color": "#B42318"}},
+      {"nombre": "Error plazo", "selector": "@cotizador-plazo-error-msg", "texto": "Elige el plazo.",
+       "estilos": {"font-size": "14.4px", "font-weight": "550", "color": "#B42318"}}
+    ],
+    "resultado": [
+      {"nombre": "Prima mensual", "selector": "@cotizador-prima-mensual-text", "texto": "re:.*S/ \\d{1,3}(,\\d{3})*\\.\\d{2}.*",
+       "estilos": {"font-size": "57.6px", "font-weight": "750"},
+       "movil": {"estilos": {"font-size": "44.8px"}, "debajo_de": "form"},
+       "escritorio": {"a_la_derecha_de": "form"}},
+      {"nombre": "Prima anual", "selector": "@cotizador-prima-anual-text", "texto": "re:.*S/ \\d{1,3}(,\\d{3})*\\.\\d{2}.*"},
+      {"nombre": "Suma en el resumen", "selector": "@cotizador-resumen-suma-asegurada-text", "texto": "re:.*S/ \\d{1,3}(,\\d{3})*.*"},
+      {"nombre": "Número de cotización", "selector": "@cotizador-numero-text", "texto": "re:.+"},
+      {"nombre": "Fecha de emisión", "selector": "@cotizador-fecha-cotizacion-text", "texto": "re:.*\\d{2}/\\d{2}/\\d{4}.*"},
+      {"nombre": "Fecha de vencimiento", "selector": "@cotizador-fecha-vencimiento-text", "texto": "re:.*\\d{2}/\\d{2}/\\d{4}.*"},
+      {"nombre": "Botón Contratar", "selector": "@cotizador-contratar-btn", "texto": "Contratar",
+       "estilos": {"font-size": "16.8px", "font-weight": "700"}}
+    ]
+  }
+}

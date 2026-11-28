@@ -1,0 +1,5 @@
+{
+  "_comentario": "Xray Cloud. El QE registra los casos y crea la Test Execution en Xray; el framework solo actualiza estados. 'ambientes' traduce AMBIENTE al Test Environment para avisar si no coinciden. Credenciales NUNCA aquí: XRAY_CLIENT_ID y XRAY_CLIENT_SECRET.",
+  "jiraUrl": "",
+  "ambientes": {"local": "LOCAL", "dev": "DEV", "certi": "CERTI"}
+}
