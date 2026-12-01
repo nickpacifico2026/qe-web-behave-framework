@@ -2,7 +2,7 @@
 # Ejecutar:  $env:AMBIENTE="dev"; .\venv\Scripts\python.exe -m behave --tags=@EjemploWeb
 Feature: Ejemplo web - cotizador de seguro de vida
 
-  @EjemploWeb @xc-cotizador_web @pg-Cotizador_diseno
+  @EjemploWeb @xc-cotizador_web @pg-Cotizador
   Scenario Outline: La pantalla inicial cumple el diseño "<datos>"
     Given el usuario ingresa a la pantalla del excel "<datos>"
     Then la pantalla "inicial" cumple la guía de diseño "hu01" en "escritorio"
@@ -12,7 +12,7 @@ Feature: Ejemplo web - cotizador de seguro de vida
       | datos |
       |     1 |
 
-  @EjemploWeb @xc-cotizador_web @pg-Cotizador_campos_obligatorios
+  @EjemploWeb @xc-cotizador_web @pg-Cotizador
   Scenario Outline: Campos obligatorios "<datos>"
     Given el usuario ingresa a la pantalla del excel "<datos>"
     When el usuario calcula la prima
@@ -23,7 +23,7 @@ Feature: Ejemplo web - cotizador de seguro de vida
       | datos |
       |     2 |
 
-  @EjemploWeb_ @xc-cotizador_web @pg-Cotizador
+  @EjemploWeb @xc-cotizador_web @pg-Cotizador
   Scenario Outline: Cotización exitosa y contratar "<datos>"
     Given el usuario ingresa a la pantalla del excel "<datos>"
     When el usuario completa el cotizador con los datos "<datos>"

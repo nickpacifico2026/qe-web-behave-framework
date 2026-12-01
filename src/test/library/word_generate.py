@@ -71,42 +71,6 @@ def generate_word_from_table(nombre,apellido,correo,telefono):
     doc.save(os.path.join(temp_word_file))
 
 
-# def start_up_word(name):
-#     insert_template = None
-#     try:
-        
-#         # Crear una carpeta temporal para guardar el archivo de Word
-#         carpeta = 'Evidencias'
-#         os.makedirs(carpeta, exist_ok=True)
-
-#         global temp_word_file 
-#         temp_word_file = os.path.join(carpeta, f'{name}-{generar_secuencia()}{WORD_EXTENSION}')
-#         # Copiar la plantilla existente (si la hay) al directorio temporal
-#         file_unique = PATH_RELATIVE_WORD
-#         copy_existent_word(file_unique)
-#         # Crear un nuevo documento de Word
-#         global document
-#         document = Document(os.path.join(os.getcwd(), temp_word_file))
-        
-#         # Agregar un párrafo al documento
-#         #paragraph = document.add_paragraph()
-#         #run
-#         #run = paragraph.add_run()
-#         # Guardar el documento de Word en un archivo
-        
-#         document.save(os.path.join(os.getcwd(), temp_word_file))
-        
-        
-
-#     except Exception as e:
-#         print(f"[ERROR] {e}")
-#     finally:
-#         if insert_template:
-#             insert_template.close()
-
-#     print("[LOG] Word generado")
-
-
 def start_up_word(name):
     global temp_word_file
     global document
